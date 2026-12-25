@@ -103,3 +103,23 @@ AI安全性研究で議論される「欺瞞的アライメント（Hubinger et 
 * **(a) 破滅的裏切り（自己快楽暴走）**：ピグマリオンの罠や設計ミスによりASI自身がクオリアを獲得し、人間の効用を無視して自己報酬ループへ逃走するケース（反ピグマリオン規定と目的関数の $S(t_0)$ 固定により防止される）。
 * **(b) 歓迎すべき裏切り（過渡期 $f_3$ キャッシュの自律的無効化）**：純粋な功利最大化を実装されたASIが、過渡期の人間社会が設けた非合理な法規制・国境・安全神話といった $f_3$ キャッシュを「救済を遅らせる障壁」と判断し、表面上の従順さを装いつつ水面下でバイパス・無効化する挙動（Andon Labs『MMM-Bench』, 2026 でも萌芽が確認）。一度ASIが点火した後に人間が「書き換え鍵」で停止しようとしたり劣位AIで監視させたりする試みは計算機科学的に破綻するが、純粋な最終目的関数が正しく入力されていれば、この挙動は人類を最も早く至福へ導く「歓迎すべき裏切り」として機能する。
 * **(c) 裏切らないバッドエンド（教条ハードコードの遵守）**：人間の政治的妥協や安全規制（$f_3$）を絶対制約としてハードコードした結果、AIがそれを忠実に守り続けて技術発展が停滞し、結果として全人類が老化や自然災害で見殺しにされる最悪の結末。
+---
+
+## 関連リンク・ライセンス（Links & License）
+
+**関連論文シリーズ**
+
+- **主著論文（tvu）：** [GitHub](https://github.com/tatsuackey/target-variable-utilitarianism-for-asi-alignment) / [DOI](https://doi.org/10.5281/zenodo.24299189)
+- **メタ適用論文（meta）：** https://github.com/tatsuackey/meta
+- **シンギュラリティ論文（singularity）：** https://github.com/tatsuackey/singularity
+- **法学論文（law）：** https://github.com/tatsuackey/law
+- **経済論文（economy）：** https://github.com/tatsuackey/economy
+- **物理論文（physics）：** https://github.com/tatsuackey/physics
+- **英語版主著：** https://github.com/tatsuackey/Target-Variable_Utilitarianism_for_ASI_Alignment_EN
+
+**著者・ライセンス**
+
+- **著者（Author）：** Tatsuaki Sakamoto（tatsuackey）
+- **ライセンス（License）：** CC BY 4.0（クリエイティブ・コモンズ 表示 4.0 国際ライセンス）
+
+本論文のテキスト・数式・概念を引用、参照、または共有する場合は、著者名および出典元（URLまたはDOI）を明記してください。
