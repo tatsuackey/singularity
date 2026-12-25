@@ -1,5 +1,8 @@
 # シンギュラリティの多層分類と終局分岐モデル：現実世界と最終目的関数を繋ぐ橋渡し論考
 
+対象可変功利主義（TVU）の定義集と論文シリーズ目次：https://github.com/tatsuackey
+
+
 **File:** `singularity.md`  
 **Status:** Draft v0.1 (2026/12/18)  
 **Cross-References:** 主著論文 `tvu`（第一・二層：規範原理・契約スコープ・最終目的関数）、`physics`（第三層：物理量 $E$ 変換・連続性・意識統合）、`leby`（各論：寿命脱出誕生年・生存戦略）[cite: 3, 9]
